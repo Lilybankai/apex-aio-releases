@@ -5,6 +5,32 @@
      app until it is renamed.
 -->
 
+## 1.3.27-beta.4 — 2026-12-14
+
+Two iRacing changes: the damage widget now shows what a hit is costing you
+in lap time, and the standings no longer leave a car stuck a lap ahead.
+
+### Added
+
+- **Damage & Repair in iRacing: how much the damage is costing you.**
+  iRacing doesn't say how damaged a car is, only that it needs a repair, so
+  the widget now measures it in lap time. From the moment iRacing first asks
+  for a repair, a new PACE LOST line compares your clean laps since the hit
+  with your clean laps before it, e.g. "+1.4 s/lap", amber under a second a
+  lap and red from there. It says "measuring" until your first clean lap
+  after the hit, "no loss" when the difference is too small to matter, and
+  it clears once the car is repaired. LAST HIT now also names the lap the
+  hit happened on. Laps with an off, a new incident, a caution or a pit
+  visit are left out on both sides. (iRacing, beta.)
+
+### Fixed
+
+- **iRacing standings: a car could sit a lap up for the rest of the race.**
+  After an odd lap-count blip (a pit stop or tow to the box can cause one),
+  Apex could keep a car a whole lap ahead of where iRacing has it, so you
+  showed P2 while leading on iRacing's own board. Apex now goes back to
+  iRacing's lap count after 30 seconds, so the order puts itself right.
+
 ## 1.3.27-beta.3 — 2026-12-14
 
 Bass shakers in the Peripherals tab, SimHub-style light bars, and a new
