@@ -5,6 +5,40 @@
      app until it is renamed.
 -->
 
+## 1.3.30-beta.1 — 2026-12-20
+
+The beta moves above stable 1.3.29. The Damage widget gets a car view, and
+iRacing's standings get clearer licences, iRatings and the lobby's strength
+of field.
+
+### Changed
+
+- **Beta reopened above stable 1.3.29.** Everything in 1.3.29 is in this
+  beta too, including the engineer hearing you on Windows in any language.
+
+### Added
+
+- **A car view for the Damage widget.** The Damage card on the Overlays tab
+  has a new **Design** setting: the usual list, or a top-down car. In Le Mans
+  Ultimate the bodywork shows aero damage and each corner shows its
+  suspension damage, in the same colours as the bars. Each wheel is coloured
+  by how much tread is left, on both sims. Add `&damage=car` to a Browser
+  Source URL to keep that one source on the car view.
+- **Where you were hit, on iRacing.** iRacing doesn't say which part of the
+  car is damaged, so the car view is coloured by whether a repair is needed,
+  and an arrow marks the side the last hard hit came from, worked out from
+  how the car was thrown. The list view's LAST HIT line now names the side
+  too, for example "front-left · 8s ago".
+- **iRacing: clearer licences and iRatings in the standings.** Each licence
+  badge is in its licence colour (A blue, B green, C yellow, D orange,
+  Rookie red, Pro black), with the safety rating first and the letter
+  after, for example "2.42 A". The iRating and how much it would change if
+  the race finished now share one white pill, "3.4k ▲26", green for a gain
+  and red for a loss. The relative's licence badges match.
+- **iRacing: strength of field in the standings header.** The bar at the
+  top of the standings shows the lobby's SOF, worked out the way iRacing
+  does it.
+
 ## 1.3.29 — 2026-12-20
 
 The race engineer now hears you on Windows set to any language.
