@@ -5,39 +5,53 @@
      app until it is renamed.
 -->
 
-## 1.3.30-beta.1 — 2026-12-20
+## 1.3.30 — 2026-12-21
 
-The beta moves above stable 1.3.29. The Damage widget gets a car view, and
-iRacing's standings get clearer licences, iRatings and the lobby's strength
-of field.
-
-### Changed
-
-- **Beta reopened above stable 1.3.29.** Everything in 1.3.29 is in this
-  beta too, including the engineer hearing you on Windows in any language.
+The engineer tells you the pace you need to catch the car ahead and what
+traffic is coming this lap, and the track map shows your teammate and the
+sector lines.
 
 ### Added
 
-- **A car view for the Damage widget.** The Damage card on the Overlays tab
-  has a new **Design** setting: the usual list, or a top-down car. In Le Mans
-  Ultimate the bodywork shows aero damage and each corner shows its
-  suspension damage, in the same colours as the bars. Each wheel is coloured
-  by how much tread is left, on both sims. Add `&damage=car` to a Browser
-  Source URL to keep that one source on the car view.
-- **Where you were hit, on iRacing.** iRacing doesn't say which part of the
-  car is damaged, so the car view is coloured by whether a repair is needed,
-  and an arrow marks the side the last hard hit came from, worked out from
-  how the car was thrown. The list view's LAST HIT line now names the side
-  too, for example "front-left · 8s ago".
-- **iRacing: clearer licences and iRatings in the standings.** Each licence
-  badge is in its licence colour (A blue, B green, C yellow, D orange,
-  Rookie red, Pro black), with the safety rating first and the letter
-  after, for example "2.42 A". The iRating and how much it would change if
-  the race finished now share one white pill, "3.4k ▲26", green for a gain
-  and red for a loss. The relative's licence badges match.
-- **iRacing: strength of field in the standings header.** The bar at the
-  top of the standings shows the lobby's SOF, worked out the way iRacing
-  does it.
+- **Pace to catch the car ahead.** In a race, as you cross the line, the
+  engineer tells you the gap to the next car in your class and the lap time
+  you need to catch it before the flag: "P4, 8.2 ahead. You need 1:42.3,
+  three tenths a lap quicker." If you are already quicker, it tells you how
+  many laps until you are with them. On the Engineer tab, **Catch-pace
+  calls** chooses the car ahead, the car ahead and the class leader, or off.
+  You can also set the gap it speaks for (1.5 to 30 seconds to start with),
+  how often (every lap, or every second or third), and plain numbers
+  instead of the engineer's wording.
+- **Traffic forecast for the lap.** In a multiclass session the engineer
+  tells you at the line how many faster cars will reach you this lap ("Two
+  Hypercars will come through this lap"), or that you have a clear lap, or
+  the next two or three. Useful for finding a clean lap in practice and
+  qualifying as well as in the race. **Traffic forecast** and **Announce
+  clear laps** on the Engineer tab switch it off.
+- **Your teammate on the track map.** In a team race, while a teammate is
+  driving, your car is the white marker on the track map, on the Team tab
+  and on the web pit wall, so you can find it at a glance.
+- **Sector lines on the track map.** Thin lines mark where each sector
+  starts. **Sector lines** on the Track Map's page sets them to Practice
+  only (every session that is not a race), Always, or Off. In Le Mans
+  Ultimate the lines appear once cars have crossed them, usually within the
+  first lap, and are remembered for that track.
+
+### Fixed
+
+- **"With you in about 6 seconds" was wrong.** When a faster car was
+  closing, the engineer counted down to it, and the car was usually only a
+  second or two behind when you heard it. The engineer now says how far
+  back the car is when you hear the call ("Hypercar behind, about a second
+  and a half back, closing"). The same goes for slower cars you are
+  catching.
+- **Gaps to lapped and lapping cars read true.** Le Mans Ultimate stops
+  timing a car once it is a lap down, and the app then worked the gap out
+  from distance at your average speed. That read too short on a straight
+  and too long in a slow corner, by up to half. The gap is now the time you
+  take to drive that stretch of road, from your own last clean lap, so the
+  Relative widget and the engineer's answers about the car behind or ahead
+  match what you see. It starts once you have done one clean lap.
 
 ## 1.3.29 — 2026-12-20
 
