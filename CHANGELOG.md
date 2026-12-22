@@ -5,35 +5,29 @@
      app until it is renamed.
 -->
 
-## 1.3.31-beta.1 — 2026-12-21
+## 1.3.31 — 2026-12-22
 
-Everything in 1.3.30, plus iRacing pit work: buttons for the pit menu, a
-view of the stop while you are in the stall, and a Damage widget that only
-shows what iRacing really reports.
-
-### Added
-
-- **Buttons for the iRacing pit menu.** The four pit menu buttons you bind
-  for Le Mans Ultimate (**Pit menu ▲ / ▼ / + / −** in Settings, Controls,
-  Your buttons) now work the iRacing Pit panel too. Up and down move a
-  highlighted row; plus and minus change it: fuel a litre at a time, each
-  tyre's change and pressure, the next compound, the tear-off, the fast
-  repair, and clear all. Turn on **iRacing pit commands** on the iRacing
-  Pit widget's page first. If the panel is hidden, the first press only
-  brings it up. A value that iRacing refuses is marked in red.
-- **The stop, while you are in the pit stall.** The iRacing Pit panel shows
-  how long you have been stopped, the required and optional repair time
-  left, each service job ticked off as the crew finishes it, the tyres
-  changed, and the fuel in the tank with what is still to go in.
+Apex leaves LMU's own force feedback alone unless you switch the Wheel tab
+on, and never takes the wheel from LMU in the middle of a session.
 
 ### Fixed
 
-- **The Damage widget in iRacing no longer sits at 100%.** The car design
-  showed tyre tread percentages that iRacing only updates in the pit stall,
-  so they stayed at 100% whatever happened to the car. They are gone in
-  iRacing (Le Mans Ultimate and RaceRoom keep them). A heavy hit now shows
-  on the widget straight away even when iRacing has not asked for a repair,
-  and the required and optional repair times each get their own line.
+- **No more lost force feedback in LMU with Apex open.** LMU only sets up
+  force feedback when it starts, and doesn't get it back once another app
+  has taken the wheel. Switching force feedback on in the Wheel tab while
+  LMU was running could leave you with none at all, even after switching
+  it off again, until you restarted everything. Now:
+  - Switching it on while LMU is running doesn't touch the wheel. The Wheel
+    tab shows **Waiting**, and Apex takes over the next time LMU starts.
+    **Take over now** is there if you want it straight away, and says what
+    it costs: LMU's own force feedback stays off until you restart LMU.
+  - Switching it off while LMU is running lets go of the wheel at once, and
+    the tab tells you to restart LMU to get its own force feedback back.
+- **Apex lets go of your wheel when it doesn't need it.** Apex reads wheel
+  buttons for the controls you bind in Apex. It used to keep your wheel open
+  for the rest of the session after you'd looked at the bindings, even with
+  nothing bound, and didn't always release it properly when it stopped. Now
+  it holds no controller at all unless a wheel button is actually bound.
 
 ## 1.3.30 — 2026-12-21
 
@@ -82,40 +76,6 @@ sector lines.
   take to drive that stretch of road, from your own last clean lap, so the
   Relative widget and the engineer's answers about the car behind or ahead
   match what you see. It starts once you have done one clean lap.
-
-## 1.3.30-beta.1 — 2026-12-20
-
-The beta moves above stable 1.3.29. The Damage widget gets a car view, and
-iRacing's standings get clearer licences, iRatings and the lobby's strength
-of field.
-
-### Changed
-
-- **Beta reopened above stable 1.3.29.** Everything in 1.3.29 is in this
-  beta too, including the engineer hearing you on Windows in any language.
-
-### Added
-
-- **A car view for the Damage widget.** The Damage card on the Overlays tab
-  has a new **Design** setting: the usual list, or a top-down car. In Le Mans
-  Ultimate the bodywork shows aero damage and each corner shows its
-  suspension damage, in the same colours as the bars. Each wheel is coloured
-  by how much tread is left, on both sims. Add `&damage=car` to a Browser
-  Source URL to keep that one source on the car view.
-- **Where you were hit, on iRacing.** iRacing doesn't say which part of the
-  car is damaged, so the car view is coloured by whether a repair is needed,
-  and an arrow marks the side the last hard hit came from, worked out from
-  how the car was thrown. The list view's LAST HIT line now names the side
-  too, for example "front-left · 8s ago".
-- **iRacing: clearer licences and iRatings in the standings.** Each licence
-  badge is in its licence colour (A blue, B green, C yellow, D orange,
-  Rookie red, Pro black), with the safety rating first and the letter
-  after, for example "2.42 A". The iRating and how much it would change if
-  the race finished now share one white pill, "3.4k ▲26", green for a gain
-  and red for a loss. The relative's licence badges match.
-- **iRacing: strength of field in the standings header.** The bar at the
-  top of the standings shows the lobby's SOF, worked out the way iRacing
-  does it.
 
 ## 1.3.29 — 2026-12-20
 
