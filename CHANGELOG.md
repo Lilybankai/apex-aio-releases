@@ -5,6 +5,108 @@
      app until it is renamed.
 -->
 
+## Unreleased
+
+## 1.3.35-beta.1 — 2026-12-28
+
+Everything in 1.3.34, plus the iRacing side of this round: real flags and a
+Stats tab, iRacing race results in Discord, an engineer who tells you the
+iRating of the cars around you, and a full-screen dash for a second screen.
+
+### Added
+
+- **Sector colours on the Delta bar.** A thin strip under the bar lights up
+  each sector as you finish it: purple for the fastest in your class this
+  session, green for your own best, yellow for slower. The sector you are in
+  is outlined. Turn it off with **Sectors** on the Delta card.
+- **Each sim keeps its own overlays.** Le Mans Ultimate, iRacing and RaceRoom
+  now each remember which widgets are on, where they sit and how they are set
+  up, in game, in OBS, in training and in VR. Your current layout is copied to
+  every sim the first time you open this version, so nothing is lost.
+- **One action, buttons on more than one wheel.** Each binding in Settings,
+  Controls can now hold several buttons: click **+ another** and press a
+  button on your other rim. Any of them does the job, so a GT wheel and a
+  formula wheel can both change the Classic dash page without rebinding.
+- **An edit bar at the top of the screen.** Push the mouse to the top edge of
+  your main screen and a small **Edit overlays** bar slides down. It hides
+  again by itself and never takes focus from the game. Turn it off with
+  **Edit bar at top of screen** in the in-game overlay settings.
+- **Your engineer can call you by name.** Type it in **What should your
+  engineer call you?** on the Engineer tab. He uses it now and then on the big
+  moments (the start, the flag, a place won or lost, a personal best), never
+  on warnings.
+- **Damage for every car in the standings (Le Mans Ultimate).** A new **DMG**
+  column, off by default, shows each car's bodywork damage as a percentage,
+  amber then red, with a red square when a part has come off.
+- **Pimax, our VR partner.** The VR tab now has a Pimax Dream Air card with a
+  shop link and the code **CHILL** for 2% off.
+- **Release notes for your sim first.** Notes about another sim are folded
+  away behind a **Show** line, and the update popup stays shut when an update
+  has nothing for the sim you drive.
+- **A Stats tab for iRacing.** Your iRating and safety rating over time,
+  wins, podiums, average finish and incidents, and every race with what it
+  did to your iRating and SR. It starts from this version.
+  <!-- sims: iracing -->
+- **Nationality flags in the iRacing standings and relative.** Switch on
+  **Nationality** on either card to show each driver's flag before their
+  name, from the flag they chose in iRacing.
+  <!-- sims: iracing -->
+- **iRacing race results in Discord.** A finished online iRacing race now
+  posts to any Discord channel that announces iRacing, once the result has
+  settled, just like Le Mans Ultimate results.
+  <!-- sims: iracing -->
+- **The engineer knows the cars around you in iRacing.** The first time a car
+  settles close ahead or behind, he tells you their iRating and licence
+  ("right behind, 2.3k, A-licence"). Asking for the car ahead or behind
+  includes it too. Turn it off with **Rival ratings** on the Engineer tab.
+  <!-- sims: iracing -->
+
+- **A full-screen dash for a 1920 × 720 screen on your rig (beta).** The new
+  **Dash** tab puts revs, gear, speed, delta, predicted lap, tyres, fuel laps,
+  brake bias, TC and ABS, and the gaps ahead and behind on a second screen, in
+  two looks: Apex and Alien GT. Plug the screen in, switch on **Show the dash**
+  and it opens on the right screen by itself. No screen yet? **Preview in a
+  window** shows it with demo data.
+- **Register a hardware dash.** If you bought an Apex dash, type the code from
+  the card in the box in Settings, Account, **Hardware dash**, and the Dash tab
+  is added to your account on any release channel.
+
+### Changed
+
+- **The Training tab looks like the Overlays tab.** The same picture gallery,
+  and a page per widget with it live beside its settings.
+- **iRating colours follow iRacing's own scale.** Fifteen colours, each
+  covering 200, from orange for a new driver through blue and violet to red at
+  the top.
+  <!-- sims: iracing -->
+
+### Fixed
+
+- **Speed, revs, tyres and fuel no longer freeze when someone leaves the
+  session (Le Mans Ultimate).** When a car left, Apex could keep reading an old
+  copy of yours that the game leaves behind, so everything about your own car
+  stopped while the gaps carried on. It now always follows the live car.
+- **The edit hotkey toggles every time.** Holding the key a fraction too long
+  made it go round more than once and land back in edit mode, so you had to
+  click Done. Now one press is one step, and the game gets the keyboard back
+  as soon as you leave edit mode.
+- **The race engineer talks more in iRacing.** He skipped the start call and
+  the black-and-white flag when they came just after an incident, started
+  over every time someone joined a practice, and held tow and meatball calls
+  while you were stopped.
+  <!-- sims: iracing -->
+- **Track and driver names with accents in iRacing.** Interlagos (Autódromo
+  José Carlos Pace), Hockenheim and drivers like Hrabkovský were shown with
+  garbled letters. Names already saved wrong are mended too.
+  <!-- sims: iracing -->
+- **iRacing standings in a replay.** The tower now follows what is on screen,
+  instead of keeping the cars that had finished at the top.
+  <!-- sims: iracing -->
+- **iRacing results keep coming in after you leave the car.** The rest of the
+  field's finishes and the official result were lost once you climbed out.
+  Review also no longer pairs a race with the wrong track's result.
+  <!-- sims: iracing -->
+
 ## 1.3.34 — 2026-12-28
 
 Sector colours on the Delta bar, each sim keeping its own overlay layout, one
@@ -59,6 +161,56 @@ and a race engineer who knows your name.
   made it go round more than once and land back in edit mode, so you had to
   click Done. Now one press is one step, and the game gets the keyboard back
   as soon as you leave edit mode.
+
+## 1.3.34-beta.1 — 2026-12-23
+
+Everything in 1.3.33 (the Wheel tab and force feedback removed), plus clearer
+iRatings in the iRacing standings and the iRacing pit work from
+1.3.31-beta.1: buttons for the pit menu, a view of the stop while you are in
+the stall, and a Damage widget that only shows what iRacing really reports.
+
+### Removed
+
+- **The Wheel tab is gone.** Apex no longer runs MyFFB and never touches your
+  wheel's force feedback, so force feedback comes only from the game (set it
+  in LMU's own Controls screen) or your wheelbase's own software. If you used
+  the Wheel tab, set your wheel up in LMU again: point steering back at your
+  real wheel rather than vJoy, and turn LMU's force feedback back on.
+  Binding wheel buttons to Apex actions (push-to-talk, MFD pages, the pit
+  menu) is unchanged.
+
+### Added
+
+- **iRatings in the iRacing standings, easier to read.** Each driver's
+  iRating is a badge the same size as the safety-rating part of the licence
+  badge beside their name, with the same space around the number, so the
+  two read as a pair. Its colour shows the rating, in steps of 100 to match
+  the number: soft grey for a new driver, through blue, to violet at the top
+  of the field. The change it would make if the race finished now sits
+  beside it in green or red, on the standings' own background, and shows
+  "–" when there is no change (practice, qualifying), so every row has the
+  same layout.
+- **Buttons for the iRacing pit menu.** The four pit menu buttons you bind
+  for Le Mans Ultimate (**Pit menu ▲ / ▼ / + / −** in Settings, Controls,
+  Your buttons) now work the iRacing Pit panel too. Up and down move a
+  highlighted row; plus and minus change it: fuel a litre at a time, each
+  tyre's change and pressure, the next compound, the tear-off, the fast
+  repair, and clear all. Turn on **iRacing pit commands** on the iRacing
+  Pit widget's page first. If the panel is hidden, the first press only
+  brings it up. A value that iRacing refuses is marked in red.
+- **The stop, while you are in the pit stall.** The iRacing Pit panel shows
+  how long you have been stopped, the required and optional repair time
+  left, each service job ticked off as the crew finishes it, the tyres
+  changed, and the fuel in the tank with what is still to go in.
+
+### Fixed
+
+- **The Damage widget in iRacing no longer sits at 100%.** The car design
+  showed tyre tread percentages that iRacing only updates in the pit stall,
+  so they stayed at 100% whatever happened to the car. They are gone in
+  iRacing (Le Mans Ultimate and RaceRoom keep them). A heavy hit now shows
+  on the widget straight away even when iRacing has not asked for a repair,
+  and the required and optional repair times each get their own line.
 
 ## 1.3.33 — 2026-12-23
 
@@ -159,6 +311,40 @@ sector lines.
   take to drive that stretch of road, from your own last clean lap, so the
   Relative widget and the engineer's answers about the car behind or ahead
   match what you see. It starts once you have done one clean lap.
+
+## 1.3.30-beta.1 — 2026-12-20
+
+The beta moves above stable 1.3.29. The Damage widget gets a car view, and
+iRacing's standings get clearer licences, iRatings and the lobby's strength
+of field.
+
+### Changed
+
+- **Beta reopened above stable 1.3.29.** Everything in 1.3.29 is in this
+  beta too, including the engineer hearing you on Windows in any language.
+
+### Added
+
+- **A car view for the Damage widget.** The Damage card on the Overlays tab
+  has a new **Design** setting: the usual list, or a top-down car. In Le Mans
+  Ultimate the bodywork shows aero damage and each corner shows its
+  suspension damage, in the same colours as the bars. Each wheel is coloured
+  by how much tread is left, on both sims. Add `&damage=car` to a Browser
+  Source URL to keep that one source on the car view.
+- **Where you were hit, on iRacing.** iRacing doesn't say which part of the
+  car is damaged, so the car view is coloured by whether a repair is needed,
+  and an arrow marks the side the last hard hit came from, worked out from
+  how the car was thrown. The list view's LAST HIT line now names the side
+  too, for example "front-left · 8s ago".
+- **iRacing: clearer licences and iRatings in the standings.** Each licence
+  badge is in its licence colour (A blue, B green, C yellow, D orange,
+  Rookie red, Pro black), with the safety rating first and the letter
+  after, for example "2.42 A". The iRating and how much it would change if
+  the race finished now share one white pill, "3.4k ▲26", green for a gain
+  and red for a loss. The relative's licence badges match.
+- **iRacing: strength of field in the standings header.** The bar at the
+  top of the standings shows the lobby's SOF, worked out the way iRacing
+  does it.
 
 ## 1.3.29 — 2026-12-20
 
