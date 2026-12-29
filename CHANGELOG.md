@@ -5,6 +5,26 @@
      app until it is renamed.
 -->
 
+## 1.3.36-beta.2 — 2026-12-29
+
+Gets your PC ready for the Apex phone app, which is on its way.
+
+### Added
+
+- **Phone companion.** Once the phone app is out, it will show when Apex is
+  open on this PC and what you are driving. From the phone you will be able to
+  install a shared setup here, turn the overlays on or off, and send a pit call
+  or a message that is shown and spoken in the car. Teammates can send you pit
+  calls and messages too, but cannot change anything on your PC. The phone
+  never touches the car or its pit menu. Turn it off in **Settings**,
+  **Application**, **Phone companion**.
+
+### Changed
+
+- **Privacy policy.** It now covers the phone companion: what your PC shares,
+  who sees messages and pit calls, how long each is kept, and
+  what a lock-screen race or a guest link you make on the phone shows.
+
 ## 1.3.36-beta.1 — 2026-12-29
 
 Everything in 1.3.35, plus the dash moving into Peripherals and, for
