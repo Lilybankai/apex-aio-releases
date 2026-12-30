@@ -5,6 +5,19 @@
      app until it is renamed.
 -->
 
+## 1.3.38-beta.4 — 2026-12-30
+
+Your phone can now be a button box for your PC.
+
+### Added
+
+- **Phone button box (beta).** Pit stop, overlay, radio and driving aid buttons
+  in the Apex phone app, with the game's own readings on them. Turn it on
+  under Settings, Application, Button board, press "Allow a phone", then type
+  the code it shows on your phone. It is off until you do, and only phones you
+  allow can press anything. Try it in practice before you race with it. It
+  needs the newest test version of the phone app.
+
 ## 1.3.38-beta.3 — 2026-12-30
 
 The stint plan now follows the car while the race is on.
